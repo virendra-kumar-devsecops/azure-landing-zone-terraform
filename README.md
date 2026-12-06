@@ -8,6 +8,12 @@ Modular, production-grade **Azure Landing Zone** Infrastructure-as-Code (IaC) im
 
 ## Architecture Overview
 
+<div align="center">
+  <img src="assets/multi-region-architecture.jpg" alt="Multi-Region Azure Landing Zone Architecture (India & USA)" width="100%" />
+</div>
+
+<br/>
+
 ```mermaid
 flowchart TB
     Users["Users"] --> FD["Azure Front Door"]
@@ -92,3 +98,4 @@ terraform plan -out=tfplan
 ```
 
 > **Security Note:** Never commit `.tfstate`, `.terraform/`, or real `.tfvars` files. Remote state is managed via Azure Storage Account backend with locking enabled.
+
