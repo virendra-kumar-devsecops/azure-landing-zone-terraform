@@ -9,6 +9,12 @@ Modular, production-grade **Azure Landing Zone** Infrastructure-as-Code (IaC) im
 ## Architecture Overview
 
 <div align="center">
+  <img src="assets/landing-zone-mindmap.png" alt="Azure Landing Zone Hierarchy, IAM, Governance & Core Pillars" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
   <img src="assets/multi-region-architecture.jpg" alt="Multi-Region Azure Landing Zone Architecture (India & USA)" width="100%" />
 </div>
 
